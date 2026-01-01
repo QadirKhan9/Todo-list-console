@@ -17,21 +17,27 @@
   the iteration process.
 -->
 
-**Language/Version**: [e.g., Python 3.11, Swift 5.9, Rust 1.75 or NEEDS CLARIFICATION]  
-**Primary Dependencies**: [e.g., FastAPI, UIKit, LLVM or NEEDS CLARIFICATION]  
-**Storage**: [if applicable, e.g., PostgreSQL, CoreData, files or N/A]  
-**Testing**: [e.g., pytest, XCTest, cargo test or NEEDS CLARIFICATION]  
+**Language/Version**: [e.g., Python 3.11, Swift 5.9, Rust 1.75 or NEEDS CLARIFICATION]
+**Primary Dependencies**: [e.g., FastAPI, UIKit, LLVM or NEEDS CLARIFICATION]
+**Storage**: [if applicable, e.g., PostgreSQL, CoreData, files or N/A]
+**Testing**: [e.g., pytest, XCTest, cargo test or NEEDS CLARIFICATION]
 **Target Platform**: [e.g., Linux server, iOS 15+, WASM or NEEDS CLARIFICATION]
-**Project Type**: [single/web/mobile - determines source structure]  
-**Performance Goals**: [domain-specific, e.g., 1000 req/s, 10k lines/sec, 60 fps or NEEDS CLARIFICATION]  
-**Constraints**: [domain-specific, e.g., <200ms p95, <100MB memory, offline-capable or NEEDS CLARIFICATION]  
+**Project Type**: [single/web/mobile - determines source structure]
+**Performance Goals**: [domain-specific, e.g., 1000 req/s, 10k lines/sec, 60 fps or NEEDS CLARIFICATION]
+**Constraints**: [domain-specific, e.g., <200ms p95, <100MB memory, offline-capable or NEEDS CLARIFICATION]
 **Scale/Scope**: [domain-specific, e.g., 10k users, 1M LOC, 50 screens or NEEDS CLARIFICATION]
 
 ## Constitution Check
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+### Compliance with AI-Native Todo Application Constitution:
+- [ ] **Simplicity First**: Solution maintains simplicity appropriate to current phase
+- [ ] **Incremental Evolution**: Implementation builds on previous phases appropriately
+- [ ] **Clear Separation of Concerns**: Architecture maintains distinct boundaries between components
+- [ ] **Production-Minded Design**: Design considers production requirements even in early phases
+- [ ] **Learnability and Clarity**: Code prioritizes readability over cleverness
+- [ ] **AI Integration Boundary**: Clear separation between AI and business logic (if applicable to phase)
 
 ## Project Structure
 
@@ -89,6 +95,50 @@ api/
 
 ios/ or android/
 └── [platform-specific structure: feature modules, UI flows, platform tests]
+
+# [REMOVE IF UNUSED] Option 4: Multi-phase application (for AI-Native Todo Application)
+# Phase I - In-Memory Console App
+console/
+├── src/
+│   ├── models/
+│   ├── services/
+│   └── cli/
+└── tests/
+
+# Phase II - Full-Stack Web Application
+backend/
+├── src/
+│   ├── models/
+│   ├── services/
+│   └── api/
+└── tests/
+
+frontend/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   └── services/
+└── tests/
+
+# Phase III - AI-Powered Todo Chatbot
+ai/
+├── src/
+│   ├── agents/
+│   ├── services/
+│   └── interfaces/
+└── tests/
+
+# Phase IV - Local Kubernetes Deployment
+k8s/
+├── manifests/
+├── helm/
+└── configs/
+
+# Phase V - Advanced Cloud Deployment
+cloud/
+├── kafka/
+├── dapr/
+└── infrastructure/
 ```
 
 **Structure Decision**: [Document the selected structure and reference the real

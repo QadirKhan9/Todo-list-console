@@ -1,8 +1,8 @@
 # Feature Specification: [FEATURE NAME]
 
-**Feature Branch**: `[###-feature-name]`  
-**Created**: [DATE]  
-**Status**: Draft  
+**Feature Branch**: `[###-feature-name]`
+**Created**: [DATE]
+**Status**: Draft
 **Input**: User description: "$ARGUMENTS"
 
 ## User Scenarios & Testing *(mandatory)*
@@ -11,7 +11,7 @@
   IMPORTANT: User stories should be PRIORITIZED as user journeys ordered by importance.
   Each user story/journey must be INDEPENDENTLY TESTABLE - meaning if you implement just ONE of them,
   you should still have a viable MVP (Minimum Viable Product) that delivers value.
-  
+
   Assign priorities (P1, P2, P3, etc.) to each story, where P1 is the most critical.
   Think of each story as a standalone slice of functionality that can be:
   - Developed independently
@@ -85,7 +85,7 @@
 ### Functional Requirements
 
 - **FR-001**: System MUST [specific capability, e.g., "allow users to create accounts"]
-- **FR-002**: System MUST [specific capability, e.g., "validate email addresses"]  
+- **FR-002**: System MUST [specific capability, e.g., "validate email addresses"]
 - **FR-003**: Users MUST be able to [key interaction, e.g., "reset their password"]
 - **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
 - **FR-005**: System MUST [behavior, e.g., "log all security events"]
@@ -113,3 +113,24 @@
 - **SC-002**: [Measurable metric, e.g., "System handles 1000 concurrent users without degradation"]
 - **SC-003**: [User satisfaction metric, e.g., "90% of users successfully complete primary task on first attempt"]
 - **SC-004**: [Business metric, e.g., "Reduce support tickets related to [X] by 50%"]
+
+## Constitution Alignment Check
+
+### Compliance with AI-Native Todo Application Constitution:
+
+**Phase-specific Requirements** (check appropriate box):
+- [ ] **Phase I - In-Memory Console App**: Python, CLI interface, in-memory storage only, no external dependencies unless strictly necessary
+- [ ] **Phase II - Full-Stack Web Application**: Next.js frontend, FastAPI backend, SQLModel ORM, Neon PostgreSQL, API-first design
+- [ ] **Phase III - AI-Powered Todo Chatbot**: OpenAI ChatKit, natural language interaction, clear AI/business logic boundary
+- [ ] **Phase IV - Local Kubernetes Deployment**: Docker containerization, Minikube, Helm charts, kubectl-ai, kagent
+- [ ] **Phase V - Advanced Cloud Deployment**: Kafka event streaming, Dapr orchestration, DigitalOcean DOKS
+
+**Cross-Phase Standards** (all phases must comply):
+- [ ] **Simplicity First**: Solution maintains appropriate simplicity for current phase
+- [ ] **Incremental Evolution**: Implementation builds on previous phases appropriately
+- [ ] **Clear Separation of Concerns**: Architecture maintains distinct boundaries between components
+- [ ] **Production-Minded Design**: Design considers production requirements even in early phases
+- [ ] **Learnability and Clarity**: Code prioritizes readability over cleverness
+- [ ] **Each phase independently runnable**: Feature can be tested in isolation
+- [ ] **No hidden magic**: Explicit configuration over convention
+- [ ] **Errors fail loudly**: Clear error messages and handling
